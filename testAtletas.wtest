@@ -1,0 +1,24 @@
+import atletas.*
+import deportes.*
+import elementos.*
+
+describe "Test de escenarios propuestos en el dominio para victoria" {
+    test "el presupuesto propio de victoria al inicio es de 40"{
+        assert.equals(40, victoria.presupuestoPropio())
+    }
+    test "Victoria se quiere parecer a Pareto (que mide 150 cms), se hace pequeña, practica judo y por lo tanto necesita un traje de judo. Además, tiene 4 entrenadores."{
+        victoria.altura(150)
+        victoria.cambiarDeporte(judo)
+        victoria.cambiarElemento(trajeDeJudo)
+        victoria.cambiarCantidadEntrenador(4)
+        assert.equals(40 + 160*3 + 50*150, victoria.presupuesto())
+    }
+    test "Victoria ahora se quiere parecer a Delpo y al inicio tiene 22 años y empieza a practicar tenis. Elonga con intensidad hasta llegar a los dos metros diez, necesita una raqueta y tiene dos entrenadores."{
+        victoria.altura(210)
+        victoria.cambiarDeporte(tenis)
+        victoria.cambiarElemento(raqueta)
+        victoria.cambiarCantidadEntrenador(2)
+        assert.equals(20+215+2200, victoria.presupuesto())
+
+    }
+}

@@ -1,0 +1,10 @@
+import elementos.*
+import atletas.*
+
+describe "Probamos que los elementos nos saben decir su valor"{
+    test "la raqueta si victoria tiene 32 años entonces la raqueta vale 3000"{
+        victoria.edad(32)
+        assert.equals(3000, raqueta.valor(victoria))
+    }
+      
+}

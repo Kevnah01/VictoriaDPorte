@@ -1,0 +1,14 @@
+import deportes.*
+
+describe "Probamos que los deportes nos saben decir su presupuesto "{
+  test "tenis al inicio vale 215"{
+    assert.equals(215, tenis.presupuesto())
+  }
+  test "tenis si ahora tiene 10 hinchas su presupuesto pasa a ser 230" {
+    tenis.cantidadDeHinchas(10)
+    assert.equals(230, tenis.presupuesto())
+  }
+  test "judo al inicio tiene un presupuesto de 480"{
+    assert.equals(3*160, judo.presupuesto())
+  }
+}
